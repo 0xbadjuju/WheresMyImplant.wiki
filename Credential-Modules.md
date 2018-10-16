@@ -8,7 +8,7 @@ Reads the LSA Secrets (e.g. plaintext service logon credentials) from the Window
 
 ## SAM
 #### Overview<br>
-Reads the local user password hashes from the registry.<Br>
+Reads the local user password hashes from the registry. Requires SYSTEM privileges.<Br>
 #### PowerShell<br>
 `[WheresMyImplant.Credentials]::DumpSAM()`<br>
 #### rundotnetdll32 <br>
@@ -16,7 +16,7 @@ Reads the local user password hashes from the registry.<Br>
 
 ## Domain Cached Credentials
 #### Overview<br>
-Reads the cached Domain User credentials.<Br>
+Reads the cached Domain User credentials. Requires SYSTEM privileges.<Br>
 #### PowerShell<br>
 `[WheresMyImplant.Credentials]::DumpDomainCache()`<br>
 #### rundotnetdll32 <br>
